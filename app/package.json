@@ -4,10 +4,12 @@
   "description": "Render frontend (server- and client-side)",
   "private": true,
   "license": "MIT",
-  "scripts": {
+  "homepage": "colouringterrassa/",
+  
+    "scripts": {
     "clean": "rm -rf build",
-    "start": "PGHOST=localhost PGDATABASE=colouringcitiesdb PGUSER=colouring_cities PGPASSWORD=123456 PGPORT=5432 TILECACHE_PATH=./tilecache APP_COOKIE_SECRET=123456 razzle start",
-    "build": "razzle build",
+    "start": "razzle start ",
+    "build": "razzle build --noninteractive",
     "test": "razzle test --env=jsdom",
     "lint": "eslint --ext .tsx --ext .ts .",
     "start:prod": "NODE_ENV=production node build/server.js"
@@ -34,7 +36,7 @@
     "node-fs": "^0.1.7",
     "nodemailer": "^6.4.11",
     "pg-format": "^1.0.4",
-    "pg-promise": "^10.11.1",
+    "pg-promise": "^11.9.1",
     "query-string": "^6.13.1",
     "rc-slider": "^10.5.0",
     "react": "^17.0.2",
